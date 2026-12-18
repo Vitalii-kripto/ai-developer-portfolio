@@ -23,3 +23,10 @@ Business-oriented AI application developer with engineering education and manage
 ## Contact
 - Email: ivitalii031@gmail.com
 - Telegram: @vitaly75
+
+## Demonstration materials / Материалы
+- [Smartender workflow and validation](https://github.com/Vitalii-kripto/smartender-portfolio/blob/main/WORKFLOW.md)
+- [RAG example (synthetic)](https://github.com/Vitalii-kripto/gidroizol-gpt-portfolio/blob/main/DEMO.md)
+- [Marketing automation example (synthetic)](https://github.com/Vitalii-kripto/ai-ad-copy-generator-portfolio/blob/main/DEMO.md)
+
+Real screenshots are provided for Smartender and Generation Act. The RAG and marketing examples are explicitly illustrative, not recorded production results.
